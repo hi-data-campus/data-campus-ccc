@@ -104,7 +104,25 @@ Applicant response to sexual orientation question.
 {% docs cctc_appl_std_par %}
 Identifies whether the student is a parent with a child or children under age 18 who receives more than half their support from.
 
+Response options: True or False
+
 *CCCApply Field: student_parent*
+{% enddocs %}
+
+{% docs cctc_appl_deps_u18 %}
+Identifies the total number of children or dependents age 17 years and younger who receive more than half their support from a student parent.
+
+Response options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9+
+
+*CCCApply Field: student_deps_under18*
+{% enddocs %}
+
+{% docs cctc_appl_deps_18o %}
+Identifies total number of children or dependents age 18 years and older who receive more than half their support from a student parent.
+
+Response options: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9+
+
+*CCCApply Field: student_deps_18over*
 {% enddocs %}
 
 {% docs cctc_pg1_edu_lvl %}
