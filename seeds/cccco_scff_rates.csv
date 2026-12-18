@@ -31,42 +31,55 @@ SE,Student Success Equity Point Value,2023,2023-24,184
 SE,Student Success Equity Point Value,2024,2024-25,186
 SE,Student Success Equity Point Value,2025,2025-26,190
 SE,Student Success Equity Point Value,2026,2026-27,199
+C1,Single District Small College,2023,2023-24,6439546
 C1,Single District Small College,2024,2024-25,6508449.14
 C1,Single District Small College,2025,2025-26,6658143.47
 C1,Single District Small College,2026,2026-27,6945109.45
+C2,Single District Medium College,2023,2023-24,8586065
 C2,Single District Medium College,2024,2024-25,8677936.16
 C2,Single District Medium College,2025,2025-26,8877528.70
 C2,Single District Medium College,2026,2026-27,9260150.18
+C3,Single District Large College,2023,2023-24,10732581
 C3,Single District Large College,2024,2024-25,10847419.78
 C3,Single District Large College,2025,2025-26,11096910.43
 C3,Single District Large College,2026,2026-27,11575187.27
+C4,Multi District Small College,2023,2023-24,6439546
 C4,Multi District Small College,2024,2024-25,6508449.14
 C4,Multi District Small College,2025,2025-26,6658143.47
 C4,Multi District Small College,2026,2026-27,6945109.45
+C5,Multi District Medium College,2023,2023-24,7512806
 C5,Multi District Medium College,2024,2024-25,7593193.50
 C5,Multi District Medium College,2025,2025-26,7767836.95
 C5,Multi District Medium College,2026,2026-27,8102630.73
+C6,Multi District Large College,2023,2023-24,8586065
 C6,Multi District Large College,2024,2024-25,8677936.16
 C6,Multi District Large College,2025,2025-26,8877528.70
 C6,Multi District Large College,2026,2026-27,9260150.18
+C7,Designated Rural College,2023,2023-24,2048172
 C7,Designated Rural College,2024,2024-25,2070087.77
 C7,Designated Rural College,2025,2025-26,2117699.79
 C7,Designated Rural College,2026,2026-27,2208972.65
+C8,State Approved Center,2023,2023-24,2146516
 C8,State Approved Center,2024,2024-25,2169483.61
 C8,State Approved Center,2025,2025-26,2219381.74
 C8,State Approved Center,2026,2026-27,2315037.09
+L1,Legacy Small Center,2023,2023-24,268316
 L1,Legacy Small Center,2024,2024-25,271187.37
 L1,Legacy Small Center,2025,2025-26,277424.68
 L1,Legacy Small Center,2026,2026-27,289381.68
+L2,Legacy Small Medium Center,2023,2023-24,536629
 L2,Legacy Small Medium Center,2024,2024-25,542371.33
 L2,Legacy Small Medium Center,2025,2025-26,554845.87
 L2,Legacy Small Medium Center,2026,2026-27,578759.73
+L3,Legacy Medium Center,2023,2023-24,1073257
 L3,Legacy Medium Center,2024,2024-25,1084740.95
 L3,Legacy Medium Center,2025,2025-26,1109690.00
 L3,Legacy Medium Center,2026,2026-27,1157517.63
+L4,Legacy Medium Large Center,2023,2023-24,1609886
 L4,Legacy Medium Large Center,2024,2024-25,1627112.28
 L4,Legacy Medium Large Center,2025,2025-26,1664535.87
 L4,Legacy Medium Large Center,2026,2026-27,1736277.36
+L5,Legacy Large Center,2023,2023-24,2146516
 L5,Legacy Large Center,2024,2024-25,2169483.61
 L5,Legacy Large Center,2025,2025-26,2219381.74
 L5,Legacy Large Center,2026,2026-27,2315037.09
