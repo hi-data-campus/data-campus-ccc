@@ -16,7 +16,13 @@ certificate_pell_count,3,SE,Pell Grant Premium,Credit Certificate Pell Grant Hea
 cte_ccpg_count,1,SE,Promise Grant Premium,9+ CTE Promise Grant Headcount
 cte_count,1,SS,Student Success,9+ CTE Headcount
 cte_pell_count,1.5,SE,Pell Grant Premium,9+ CTE Pell Grant Headcount
+living_wage_ccpg_count,1,SE,Promise Grant Premium,Regional Living Wage Attained Promise Grant Headcount
+living_wage_count,1,SS,Student Success,Regional Living Wage Attained Headcount
+living_wage_pell_count,1.5,SE,Pell Grant Premium,Regional Living Wage Attained Pell Grant Headcount
 pell_count,1,SP,Supplemental,Pell Grant Recipients
+transfer_ccpg_count,1.5,SE,Promise Grant Premium,Transfer to Four-Year University Promise Grant Headcount
+transfer_count,1.5,SS,Student Success,Transfer to Four-Year University Headcount
+transfer_pell_count,2.25,SE,Pell Grant Premium,Transfer to Four-Year University Pell Grant Headcount
 transfer_level_eng_math_ccpg_count,2,SE,Promise Grant Premium,Transfer Level Math & English Promise Grant Headcount
 transfer_level_eng_math_count,2,SS,Student Success,Transfer Level Math & English Headcount
 transfer_level_eng_math_pell_count,3,SE,Pell Grant Premium,Transfer Level Math & English Pell Grant Headcount
